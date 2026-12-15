@@ -10,4 +10,5 @@ numpy
 pandas
 bm25s
 matplotlib
+tiktoken
 
