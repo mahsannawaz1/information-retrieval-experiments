@@ -1,0 +1,48 @@
+
+# Dataset files
+data/
+datasets/
+corpus/
+*.jsonl
+*.tsv
+*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables / secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Model files and generated embeddings
+models/
+embeddings/
+*.faiss
+*.pkl
+*.pickle
+*.pt
+*.pth
+*.bin

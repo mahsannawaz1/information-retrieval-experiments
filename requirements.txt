@@ -1,0 +1,13 @@
+# Retrieval project: CQADupStack (BEIR)
+# Install with: pip install -r requirements.txt
+# Later stages are commented out. Remove the "#" when you reach that stage,
+# then run the install command again.
+
+# --- Stage 1: data + BM25 + metrics (today) ---
+beir
+jupyter
+numpy
+pandas
+bm25s
+matplotlib
+
