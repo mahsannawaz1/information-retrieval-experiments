@@ -11,4 +11,6 @@ pandas
 bm25s
 matplotlib
 tiktoken
+python-dotenv
+openai
 
